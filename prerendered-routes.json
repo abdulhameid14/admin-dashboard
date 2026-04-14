@@ -1,0 +1,15 @@
+{
+  "routes": {
+    "/REPO": {},
+    "/REPO/dashboard": {},
+    "/REPO/items": {},
+    "/REPO/login": {},
+    "/REPO/messages": {},
+    "/REPO/orders": {},
+    "/REPO/reports": {},
+    "/REPO/settings": {},
+    "/REPO/support": {},
+    "/REPO/transactions": {},
+    "/REPO/users": {}
+  }
+}
